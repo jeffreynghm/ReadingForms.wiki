@@ -14,8 +14,9 @@ Different Key Problems It solve:
 
 A form is composed of different components:
 Title
-Table
+Table > Cell. Each cell contain paragraph or information
 Paragraph
+Information(e.g. information required by the cell of the form such as Name)
 Signature/ Computer Chop
 
 Objectives:
