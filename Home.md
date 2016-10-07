@@ -18,8 +18,9 @@ A form is composed of different components:
 +Information(e.g. information required by the cell of the form such as Name)
 +Signature/ Computer Chop
 
-##Objective(no "s" - singular):##
+##Objectives:##
 +To liberate all people's boring job of reading documents - smarter, faster, better!
++Open Source!!!
 
 ##Special Thanks to:##
 IEEE - Previous studies on Reading Table, such as 2013 12th International Conference on Document Analysis and Recognition, which clearly mentions that commercial software has better performance. It points to the fact that we need to pool our common knowledge to make this technologies popularized.
