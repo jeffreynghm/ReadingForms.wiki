@@ -10,7 +10,11 @@ Software:
 + Tesseract 3.0  
 + Python 3+  
 + Tensorflow 
+O/S:
++ Ubuntu
 Hardware:  
++ any depreciated computer older than 3 years old
+
 
 ##Different Key Problems It solve:##
 A form is composed of different components:  
