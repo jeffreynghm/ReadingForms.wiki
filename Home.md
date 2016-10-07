@@ -18,7 +18,7 @@ A form is composed of different components:
 +Information(e.g. information required by the cell of the form such as Name)
 +Signature/ Computer Chop
 
-##Objectives:##
+##Objective(no "s" - singular):##
 +To liberate all people's boring job of reading documents - smarter, faster, better!
 
 ##Special Thanks to:##
