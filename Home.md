@@ -6,10 +6,12 @@
 + Computer printed fonts  
 
 ##Depedancy:##
-Software:  
+Github:   
 + Tesseract 3.0  
-+ Python 3+  
 + Tensorflow  
+
+Programming Language: 
++ Python 3
 
 O/S:
 + Ubuntu  
