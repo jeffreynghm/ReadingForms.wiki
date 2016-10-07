@@ -1,5 +1,5 @@
 #Welcome to the ReadingForms wiki!#
-##ReadingForms aims to digitalizing all the paper forms into structured data format##
+##ReadingForms aims to digitalizing all the paper forms into structured data format with proper tagging##
 
 ##Assumptions:##
 + UTF8  
@@ -18,6 +18,7 @@ Hardware:
 
 ##Different Key Problems It solve:##
 A form is composed of different components:  
++ Type of Documents (Domain knowledge- determines kind of tag expecting)
 + Title  
 + Table > Cell. Each cell contain paragraph or information  
 + Paragraph  
