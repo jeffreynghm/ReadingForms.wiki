@@ -23,3 +23,4 @@ A form is composed of different components:
 
 ##Special Thanks to:##
 IEEE - Previous studies on Reading Table, such as 2013 12th International Conference on Document Analysis and Recognition, which clearly mentions that commercial software has better performance. It points to the fact that we need to pool our common knowledge to make this technologies popularized.
+However, I will utilize the data models in the previous studies to make sure that the right data is fed to the Deep Mind.
