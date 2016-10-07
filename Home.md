@@ -9,9 +9,11 @@
 Software:  
 + Tesseract 3.0  
 + Python 3+  
-+ Tensorflow 
++ Tensorflow  
+
 O/S:
-+ Ubuntu
++ Ubuntu  
+
 Hardware:  
 + any depreciated computer older than 3 years old
 
