@@ -5,7 +5,7 @@
 + UTF8  
 + Computer printed fonts  
 
-##Depedancy##
+##Depedancy:##
 + Tesseract 3.0  
 + Python 3+  
 + Tensorflow  
